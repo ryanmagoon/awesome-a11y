@@ -28,6 +28,9 @@ Awesome list of accessibility related things!
 - [WAVE (Web Accessibility Evaluation Tool)](http://wave.webaim.org/extension/)
   Another browser extension
 
+- [RatedWithAI](https://ratedwithai.com/)
+  Free accessibility scanner with instant WCAG 2.2 compliance reports
+
 ## Screen Readers
 - [NVAccess](https://www.nvaccess.org/)
   Open source, windows only, widely used
